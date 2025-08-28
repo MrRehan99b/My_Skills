@@ -1,0 +1,109 @@
+ * {margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif;}
+    body {background: #f9f9f9; color: #333; line-height: 1.6;}
+
+    /* Navbar */
+    nav {
+      background: #222;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 5%;
+    }
+    nav h2 {font-size: 1.5rem;}
+    nav ul {list-style: none; display: flex; gap: 20px;}
+    nav ul li a {color: white; text-decoration: none; transition: 0.3s;}
+    nav ul li a:hover {color: #f39c12;}
+
+    .hero {
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url("student.jpeg") no-repeat center/cover;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+
+ 
+    }
+    .hero h1 {font-size: 3rem; margin-bottom: 20px;}
+    .hero p {font-size: 1.2rem; margin-bottom: 30px;}
+    .hero button {
+      padding: 12px 25px;
+      border: none;
+      background: #f39c12;
+      color: white;
+      font-size: 1rem;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .hero button:hover {background: #e67e22;}
+
+    /* About */
+    .about {
+      padding: 80px 5%;
+      text-align: center;
+      background: white;
+    }
+    .about h2 {margin-bottom: 20px; font-size: 2rem;}
+    .about p {max-width: 800px; margin: auto; margin-bottom: 20px;}
+
+    /* Skills */
+    .skills {
+      padding: 80px 5%;
+      background: #fafafa;
+      text-align: center;
+    }
+    .skills h2 {margin-bottom: 40px; font-size: 2rem;}
+    .skill-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+    .skill {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      flex: 1 1 220px;
+      max-width: 250px;
+      transition: 0.3s;
+    }
+    .skill:hover {transform: translateY(-10px);}
+    .skill h3 {color: #f39c12; margin-bottom: 10px;}
+
+    /* Contact */
+    .contact {
+      padding: 80px 5%;
+      text-align: center;
+      background: white;
+    }
+    .contact h2 {margin-bottom: 20px; font-size: 2rem;}
+    .contact p {margin-bottom: 20px;}
+    .contact a {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 12px 20px;
+      background: #25D366;
+      color: white;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+    .contact a:hover {background: #1ebe5d;}
+
+    /* Footer */
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
